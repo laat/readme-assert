@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "esrap": "^2.2.5",
-    "oxc-parser": "^0.163.0"
+    "oxc-parser": "^0.164.0"
   },
   "scripts": {
     "clean": "rm -rf dist",
