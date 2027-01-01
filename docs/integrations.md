@@ -54,6 +54,11 @@ blocks that use `require()` instead of `import`.
 
 ## Babel
 
+For both the Babel and Flow examples, use `@babel/register` 8.0.5 or later.
+Earlier Babel 8 releases can [hang when reading code from stdin](https://github.com/babel/babel/pull/18131).
+Babel 8 requires Node.js `^22.18.0 || >=24.11.0`. On older Node.js versions
+supported by readme-assert, use Babel 7 for all the `@babel/*` packages.
+
 Use `@babel/register` to transpile on the fly:
 
 ```
