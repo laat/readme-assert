@@ -9,9 +9,9 @@
     "test": "readme-assert --require @babel/register --main ./src/index.js"
   },
   "devDependencies": {
-    "@babel/core": "^7.4.5",
-    "@babel/preset-env": "^7.4.5",
-    "@babel/register": "^7.4.4",
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/register": "^8.1.8",
     "readme-assert": "workspace:*"
   }
 }
